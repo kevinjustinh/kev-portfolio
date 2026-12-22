@@ -1,10 +1,10 @@
 # Portfolio progress
 
-HANDOFF-ANCHOR: 6611105b17e8898b984f9a9a4257087c78fa09e9
+HANDOFF-ANCHOR: 96d69e28db4ba310eda7030a6148390aa61f4dba
 
 Health: VERIFIED (2026-10-24, five standalone concept previews). Playwright CLI checked all five concepts at 375/768/1440px: 117 layout and interaction states passed, no console errors, broken images, horizontal page scrolling, or remote asset requests. TypeScript passed (`npx tsc --noEmit --incremental false`). This checkpoint changes preview files and this record only. No deployment.
 
-## Current checkpoint: three full redesign directions (2026-12-22)
+## Current checkpoint: three full redesign directions, SHELVED (2026-12-22)
 
 - Preview: `design-system/previews/redesign-previews.html` (self-contained, three tabs; fonts load from Google). Also on a private Claude design canvas, desktop and phone: https://claude.ai/artifact/99Qhn1hczDdmr7vhnR2vEV
 - A "Full Volume" (recommended): huge condensed type, color blocks, graded headshot cutout. B "Golden Hour": Golden Gate photo, navy and gold, poster cards. C "Liner Notes": paper, serif, tracklist layout.
@@ -13,7 +13,7 @@ Health: VERIFIED (2026-10-24, five standalone concept previews). Playwright CLI 
 - One read-only design review returned REVISE on all three; its main points were incorporated. Not re-reviewed.
 - Checked in Chromium at 1440 and 390: no sideways scroll, project filters work. Not checked: other browsers, tablet widths, screen reader, contrast measurement.
 - Before building: a higher-resolution headshot would help (current cutout is 726px wide). Landscape photos are stock; keep photo credits.
-- Next: Kevin picks a direction; production build happens in a fresh session. No app code changed, nothing deployed.
+- SHELVED (2026-12-22): Kevin reviewed and shelved all three; they still look AI-generated. No direction chosen, nothing to build. No app code changed, nothing deployed.
 
 ## Earlier checkpoint — five whole-site concept mockups (2026-10-24)
 
