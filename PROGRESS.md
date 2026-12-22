@@ -1,10 +1,21 @@
 # Portfolio progress
 
-HANDOFF-ANCHOR: 88cffe6b9218f29fd7808333ec2e319decd200c0
+HANDOFF-ANCHOR: 6611105b17e8898b984f9a9a4257087c78fa09e9
 
 Health: VERIFIED (2026-10-24, five standalone concept previews). Playwright CLI checked all five concepts at 375/768/1440px: 117 layout and interaction states passed, no console errors, broken images, horizontal page scrolling, or remote asset requests. TypeScript passed (`npx tsc --noEmit --incremental false`). This checkpoint changes preview files and this record only. No deployment.
 
-## Current checkpoint — five whole-site concept mockups (2026-10-24)
+## Current checkpoint: three full redesign directions (2026-12-22)
+
+- Preview: `design-system/previews/redesign-previews.html` (self-contained, three tabs; fonts load from Google). Also on a private Claude design canvas, desktop and phone: https://claude.ai/artifact/99Qhn1hczDdmr7vhnR2vEV
+- A "Full Volume" (recommended): huge condensed type, color blocks, graded headshot cutout. B "Golden Hour": Golden Gate photo, navy and gold, poster cards. C "Liner Notes": paper, serif, tracklist layout.
+- These deliberately depart from the current tokens and fonts in CLAUDE.md. Choosing one means updating those rules.
+- A's short headline "Communities people care about." is new wording, not yet approved. The full original line sits under it.
+- One read-only design review returned REVISE on all three; its main points were incorporated. Not re-reviewed.
+- Checked in Chromium at 1440 and 390: no sideways scroll, project filters work. Not checked: other browsers, tablet widths, screen reader, contrast measurement.
+- Before building: a higher-resolution headshot would help (current cutout is 726px wide). Landscape photos are stock; keep photo credits.
+- Next: Kevin picks a direction; production build happens in a fresh session. No app code changed, nothing deployed.
+
+## Earlier checkpoint — five whole-site concept mockups (2026-10-24)
 
 - Open `design-system/previews/concepts-previews.html` directly in a browser. One self-contained HTML file includes embedded fonts, all seven projects' first screenshots, and the exact `public/resume.pdf`. No server or internet needed for the preview; outbound project/article links need internet.
 - Five picker tabs: community server with four working channels and a clearly labeled placeholder colleague roster; Kev Wrapped with five slides; scripted group chat with four suggested replies; transit map with four jobs in start-year order and seven undated project branches; trading pack with four career and seven project cards that flip for details.
